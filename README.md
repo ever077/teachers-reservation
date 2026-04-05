@@ -1,6 +1,6 @@
 # 📅 Reservas de docentes
 
-Sistema FullStack de gestión de reservas de docentes Está dividido en un [Backend](/server\README.md) desarrollado con **Node.js**, **Express**, documentado con **Swagger** y una base de datos **MySQL** y un [Frontend](/client\README.md) desarrollado con **React**.
+Sistema FullStack de gestión de reservas de docentes Está dividido en un [Backend](/server/README.md) desarrollado con **Node.js**, **Express**, documentado con **Swagger** y una base de datos **MySQL** y un [Frontend](/client/README.md) desarrollado con **React**.
 
 ## ✒️ Autor
 

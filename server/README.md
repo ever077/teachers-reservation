@@ -9,15 +9,26 @@ Este backend es una API REST cond endpoints que gestionan las reservas por parte
 3. Swagger (Documnentación)
 4. MySQL (Workbench)
 
+## Vista Previa del Proyecto
+
+Aquí se puede observar la página visual de la documentación de la API.
+
+### Documentación de la API (Swagger)
+![Documentación Swagger](../screenshots/swagger-preview.png)
+*Endpoints testeados y documentados para el consumo de datos.*
+
+![Documentación Swagger - Endpoint PUT](../screenshots/swagger-preview-2.png)
+*Endpoint de actualización de datos, indicando la estrucrura de la respuestas y los posibles errores.*
+
 ## Creación del proyecto
 
 Aqui se explican los comandos utilizados al comenzar el proyecto.
 
 1. Primero se debe estar posicionado en la terminal dentro de la carpeta ```/server```:
 
-```bash
-cd server
-```
+  ```bash
+    cd server
+  ```
 
 2. Iniciar un proyecto de Node.js:
   ```bash
@@ -84,6 +95,8 @@ La aplicación se ejecuta en el puerto ```3000``` accediendo:
 ```text
 http://localhost:3000/
 ```
+
+**Importante:** Asegúrate de tener la **Base de Datos** ejecutando. Si usas MySQL Workbench, este debe estár abierto.
 
 ## Acceso a la documentación Swagger
 

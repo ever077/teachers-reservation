@@ -7,7 +7,7 @@ const cors = require("cors");
 const db = require("./db");
 
 // Puerto de la API REST
-const PORT = process.env.PORT || 3000;
+const PORT = process.env.PORT || 3001;
 
 const app = express();
 app.use(cors());
@@ -23,7 +23,7 @@ const swaggerOptions = {
     },
     servers: [
       {
-        url: "http://localhost:3001",
+        url: "http://localhost:3000",
       },
     ],
   },
@@ -396,5 +396,5 @@ app.delete("/teachers/:id", (req, res) => {
 });
 
 app.listen(PORT, () => {
-  console.log("servidor backend corriendo desde el puerto 3001");
+  console.log("servidor backend corriendo desde el puerto: " + PORT);
 });
